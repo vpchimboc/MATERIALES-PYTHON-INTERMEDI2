@@ -20,7 +20,9 @@ class VistaPersonas:
         return nombre
     def mensaje(self,mensaje):
         print(mensaje)
+    def error(self,mensaje):
+         print(mensaje)
     def mostrar_personas(self,personas):
             for persona in personas:
                  print(persona)
-    
+
